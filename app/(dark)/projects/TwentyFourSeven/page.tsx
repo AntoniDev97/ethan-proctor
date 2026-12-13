@@ -69,12 +69,16 @@ export default function DegreeShowPage() {
 
             <FadeIn className="grid grid-cols-1 md:grid-cols-2 gap-5">
               <div className="relative w-full aspect-square overflow-hidden">
-                <LoopingVideo
-                  src="/projects/TwentyFourSeven/twentyfourseven3.mp4"
-                  poster="/projects/TwentyFourSeven/twentyfourseven3-poster.webp"
-                  label="The Twenty Four Seven logo being hand-lettered on grid paper"
-                  sizes="(min-width: 768px) 50vw, 100vw"
-                />
+                {/* This video (and its poster) has a 9px black border baked into its 1000px frame;
+                    scaling it up 2% pushes the border outside the clipped box so it matches its neighbour. */}
+                <div className="absolute inset-0 scale-[1.02]">
+                  <LoopingVideo
+                    src="/projects/TwentyFourSeven/twentyfourseven3.mp4"
+                    poster="/projects/TwentyFourSeven/twentyfourseven3-poster.webp"
+                    label="The Twenty Four Seven logo being hand-lettered on grid paper"
+                    sizes="(min-width: 768px) 50vw, 100vw"
+                  />
+                </div>
               </div>
               <div className="relative w-full aspect-square overflow-hidden">
                 <LoopingVideo

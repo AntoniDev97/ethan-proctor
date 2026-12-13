@@ -21,8 +21,9 @@
   --text-body-fluid: clamp(1.25rem, 2.35vw, 2.5rem);
   --text-body-fluid--line-height: 1.45;
 
-  /* Entrance animations for above-the-fold content. They run in CSS rather than
-     JavaScript so they start on first paint, before the page's scripts load. */
+  /* Entrance animations for above-the-fold content, run in CSS rather than the
+     animation library. fade-scale (home hero) starts on first paint; fade-up on
+     project banners waits until FadeIn marks the banner image as loaded. */
   --animate-fade-up: fade-up 0.6s ease-out both;
   --animate-fade-scale: fade-scale 0.8s ease-out both;
 
