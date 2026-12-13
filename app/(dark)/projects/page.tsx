@@ -12,9 +12,9 @@ export const metadata: Metadata = {
 
 const projects = [
   {
-    id: "fletch-play",
-    title: "Fletch Play",
-    src: "/projects/fletch_play_projects_page.webp",
+    id: "hts",
+    title: "HTS",
+    src: "/projects/HTS_projects_page.webp",
   },
   {
     id: "TwentyFourSeven",
@@ -22,14 +22,14 @@ const projects = [
     src: "/projects/247_projects_page.webp",
   },
   {
-    id: "hts",
-    title: "HTS",
-    src: "/projects/HTS_projects_page.webp",
+    id: "fletch-play",
+    title: "Fletch Play",
+    src: "/projects/fletch_play_projects_page.webp",
   },
   {
-    id: "fragment",
-    title: "Fragment",
-    src: "/projects/fragment_projects_page.webp",
+    id: "impact",
+    title: "Impact",
+    src: "/projects/impact_projects_page.webp",
   },
   {
     id: "dcreflections",
@@ -41,21 +41,22 @@ const projects = [
     title: "Foxwhelp",
     src: "/projects/foxwhelp_projects_page.webp",
   },
-  {
-    id: "impact",
-    title: "Impact",
-    src: "/projects/impact_projects_page.webp",
-  },
-  {
-    id: "salacia",
-    title: "Salacia",
-    src: "/projects/salacia_project_page.webp",
-  },
-  {
-    id: "CapriSun",
-    title: "CapriSun",
-    src: "/projects/caprisun_project_page.webp",
-  },
+  // Hidden for now — uncomment to show on the projects page again.
+  // {
+  //   id: "fragment",
+  //   title: "Fragment",
+  //   src: "/projects/fragment_projects_page.webp",
+  // },
+  // {
+  //   id: "salacia",
+  //   title: "Salacia",
+  //   src: "/projects/salacia_project_page.webp",
+  // },
+  // {
+  //   id: "CapriSun",
+  //   title: "CapriSun",
+  //   src: "/projects/caprisun_project_page.webp",
+  // },
 ];
 
 const processSteps = [

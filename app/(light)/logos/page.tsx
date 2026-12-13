@@ -11,8 +11,8 @@ export const metadata: Metadata = {
 };
 
 export default function LogosPage() {
-  // Generate array of logo numbers 1-20
-  const logoNumbers = Array.from({ length: 20 }, (_, i) => i + 1);
+  // Generate array of logo numbers 1-24
+  const logoNumbers = Array.from({ length: 24 }, (_, i) => i + 1);
 
   return (
     <>
